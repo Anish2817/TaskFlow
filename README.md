@@ -2,11 +2,17 @@
 
 TaskFlow is a task management web application built using the MERN stack. It helps users create, view, update, delete, search, and organize tasks through a dashboard.
 
-## Application Screenshot
+## Application Screenshots
 
 The screenshot below shows the TaskFlow application dashboard and its user interface.
 
 ![TaskFlow Dashboard](screenshots/Taskflow.png)
+
+### Task Management
+
+This section shows the task list with different priorities and statuses.
+
+![TaskFlow Tasks](screenshots/Taskflow-Tasks.png)
 
 ## Features
 
